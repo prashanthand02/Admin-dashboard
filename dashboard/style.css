@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    display: grid;
+    grid-template: 100% / 250px 1fr;
+}
+div {
+    border: 1px solid black;
+}
+#side-bar {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background-color: rgb(177, 126, 134);
+}
+#logo {
+    display: flex;
+    gap: 5px;
+    background-color: transparent;
+    width: 100%;
+    height: 60px;
+    align-items: center;
+    border: none;
+}
+#logo > img {
+    width: 50px;
+    height: 50px;
+    margin: 0;
+}
+#logo > p {
+    font-size: 35px;
+    margin: 0;
+}
+.general-btns {
+    display: flex;
+    gap: 20px;
+    background-color: transparent;
+    width: 100%;
+    height: 40px;
+    align-items: center;
+    margin-left: 10px;
+    border: none;
+}
+.general-btns > img {
+    width: 30px;
+    height: 30px;
+    margin: 0;
+}
+.general-btns > p {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0;
+}
+#general-section {
+    margin-top: 20px;
+}
+.settings-btns {
+    display: flex;
+    gap: 20px;
+    background-color: transparent;
+    width: 100%;
+    height: 40px;
+    align-items: center;
+    margin-left: 10px;
+    border: none;
+}
+.settings-btns > img {
+    width: 30px;
+    height: 30px;
+    margin: 0;
+}
+.settings-btns > p {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0;
+}
+#settings-section {
+    margin-top: 20px;
+}
