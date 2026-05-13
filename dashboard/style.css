@@ -3,14 +3,11 @@ body {
     display: grid;
     grid-template: 100% / 250px 1fr;
 }
-div {
-    border: 1px solid black;
-}
 #side-bar {
     display: flex;
     flex-direction: column;
     height: 100%;
-    background-color: rgb(177, 126, 134);
+    background-color: rgb(196, 104, 118);
 }
 #logo {
     display: flex;
@@ -20,6 +17,7 @@ div {
     height: 60px;
     align-items: center;
     border: none;
+    margin-left: 5px;
 }
 #logo > img {
     width: 50px;
@@ -29,11 +27,13 @@ div {
 #logo > p {
     font-size: 35px;
     margin: 0;
+    color: rgb(255, 255, 255);
 }
 .general-btns {
     display: flex;
     gap: 20px;
     background-color: transparent;
+    color: rgb(255, 255, 255);
     width: 100%;
     height: 40px;
     align-items: center;
@@ -71,8 +71,44 @@ div {
 .settings-btns > p {
     font-size: 18px;
     font-weight: bold;
+    color: rgb(255, 255, 255);
     margin: 0;
 }
 #settings-section {
     margin-top: 20px;
+}
+#header {
+    display: flex;
+    width: 100%;
+    height: 50px;
+    margin: 15px 0 40px 20px;
+    box-sizing: border-box;
+}
+#header img {
+    width: 30px;
+    height: 30px;
+    margin: 0;
+}
+#header button {
+    width: 50px;
+    height: 50px;
+    border: none;
+    background-color: transparent;
+}
+#search-bar > button{
+    width: 700px;
+    height: 40px;
+    margin: 0 70px 0 20px;
+    border: none;
+    border-radius: 32px;
+    background-color: rgba(255, 175, 187, 0.699);
+}
+#profile button {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    white-space: nowrap;
+}
+#profile button > p {
+    margin: 0;
 }
