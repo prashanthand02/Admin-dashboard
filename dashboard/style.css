@@ -1,142 +1,226 @@
-body {
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+
+* {
     margin: 0;
-    display: grid;
-    grid-template: 100% / 250px 1fr;
+    padding: 0;
+    box-sizing: border-box;
 }
+
+html {
+    height: 100%;
+}
+
+body {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    min-height: 100vh;
+    font-family: "Roboto";
+}
+
 #side-bar {
     display: flex;
     flex-direction: column;
-    height: 100%;
-    background-color: rgb(196, 104, 118);
-    padding-left: 20px;
+    background-color: rgb(212, 69, 93);
+    padding-left: 10px;
 }
+
 #logo {
     display: flex;
-    gap: 5px;
-    background-color: transparent;
-    width: 100%;
-    height: 60px;
     align-items: center;
-    border: none;
-    margin-left: 5px;
+    width: 100%;
+    margin-top: 10px;
 }
-#logo > img {
-    width: 50px;
-    height: 50px;
-    margin: 0;
+
+#logo img {
+    height: 60px;
+    width: 60px;
 }
-#logo > p {
-    font-size: 35px;
-    margin: 0;
-    color: rgb(255, 255, 255);
+
+#logo p {
+    color: white;
+    font-size: 28px;
 }
+
+#general-section {
+    padding-top: 40px;
+}
+
 .general-btns {
     display: flex;
-    gap: 20px;
-    background-color: transparent;
-    color: rgb(255, 255, 255);
-    width: 100%;
-    height: 40px;
     align-items: center;
-    margin-left: 10px;
+    gap: 10px;
+    background-color: transparent;
     border: none;
+    margin: 5px 0 5px 5px;
+    cursor: pointer;
 }
-.general-btns > img {
-    width: 30px;
+
+.general-btns img {
     height: 30px;
-    margin: 0;
+    width: 30px;
 }
-.general-btns > p {
+
+.general-btns p {
+    color: white;
     font-size: 18px;
-    font-weight: bold;
-    margin: 0;
 }
-#general-section {
-    margin-top: 20px;
+
+#settings-section {
+    padding-top: 40px;
 }
+
 .settings-btns {
     display: flex;
-    gap: 20px;
-    background-color: transparent;
-    width: 100%;
-    height: 40px;
     align-items: center;
-    margin-left: 10px;
+    gap: 10px;
+    background-color: transparent;
     border: none;
+    margin: 5px 0 5px 5px;
+    cursor: pointer;
 }
-.settings-btns > img {
-    width: 30px;
+
+.settings-btns img {
     height: 30px;
-    margin: 0;
+    width: 30px;
 }
-.settings-btns > p {
+
+.settings-btns p {
+    color: white;
     font-size: 18px;
-    font-weight: bold;
-    color: rgb(255, 255, 255);
-    margin: 0;
 }
-#settings-section {
-    margin-top: 20px;
+
+#main-content {
+    display: flex;
+    flex-direction: column;
 }
+
 #header {
     display: flex;
-    width: 100%;
+    align-items: center;
     height: 50px;
-    margin: 15px 0 30px 20px;
-    box-sizing: border-box;
+    margin: 10px 20px 30px 20px;
 }
-#header img {
-    width: 40px;
-    height: 40px;
-    margin: 0;
-}
+
 #header button {
-    width: 50px;
-    height: 50px;
-    border: none;
     background-color: transparent;
+    border: none;
+    cursor: pointer;
+    margin-right: 20px;
 }
-#search-bar > button{
-    width: 700px;
+
+#header button > img {
     height: 40px;
-    margin: 0 70px 0 20px;
+    width: 40px;
+}
+
+#search-bar button {
+    height: 40px;
+    width: 700px;
+    background-color: rgb(250, 118, 142);
     border: none;
     border-radius: 32px;
-    background-color: rgba(255, 175, 187, 0.699);
+    cursor: pointer;
+    margin: 0 60px 0 20px;
 }
+
 #profile button {
     display: flex;
-    gap: 10px;
     align-items: center;
-    white-space: nowrap;
+    gap: 10px;
 }
+
 #profile button > p {
-    margin: 0;
+    font-size: 18px;
 }
+
 #user-name {
     display: flex;
-    gap: 10px;
     align-items: center;
-    padding: 0 70px 30px 25px;
-    box-shadow: 0 10px 10px -10px rgb(153, 153, 153);
+    height: 60px;
+    padding: 10px 30px 30px 20px;
+    box-shadow: 0 10px 10px -10px rgb(46, 46, 46);
 }
-#user-name > img {
-    width: 70px;
-    height: 70px;
+
+#user-name img {
+    height: 60px;
+    width: 60px;
+    margin-right: 10px;
 }
-#user-name #user {
-    line-height: 10px;
-    margin-right: auto;
+
+#user {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    flex: 1;
 }
-#user-name #user > p {
-    font-size: 18px;
-    font-weight: bold;
-} 
-#upload-btns > button {
-    background-color: rgb(196, 104, 118);
-    width: 120px;
-    height: 40px;
-    margin-left: 10px;
+
+#user p {
+    font-size: 16px;
+}
+
+#upload-btns {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#upload-btns button {
+    background-color: rgb(250, 118, 142);
     border: none;
     border-radius: 32px;
+    cursor: pointer;
+    width: 90px;
+    height: 40px;
+    font-size: 18px;
+    color: white;
+}
+
+#content {
+    display: grid;
+    grid-template-columns: 3.5fr 1.5fr;
+    background-color: rgb(250, 118, 142);
+    flex: 1;
+}
+
+#your-projects {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+
+#projects {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 20px;
+}
+
+#projects article {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 30px 30px 30px 30px;
+    background-color: rgb(255, 255, 255);
+    border-left: 10px solid rgb(2, 191, 238);
+    border-radius: 16px;
+}
+
+.project-btns {
+    align-self: flex-end;
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.project-btns button {
+    background-color: transparent;
+    border: none;
+    border-radius: 32px;
+    cursor: pointer;
+    width: 30px;
+    height: 30px;
+    font-size: 18px;
+    color: white;
 }
